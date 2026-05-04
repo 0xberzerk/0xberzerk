@@ -1,16 +1,16 @@
 ## Welcome
 
-I think in systems. I break them for a living.
+I think in systems, and break them for a living.
 
-I model everything I touch — contracts, protocols, architectures — and stress-test until something cracks. If nothing cracks, I haven't looked hard enough.
+I model everything I touch and stress-test until something cracks. If nothing cracks, I haven't looked hard enough.
 
-I don't skim code. I trace it. Every path, every edge, every assumption the author forgot about. That's where the bugs live.
+I don't skim code, I trace it. Every path, every edge, every assumption the author forgot about. That's where the bugs live.
 
 ---
 
 ### how I think
 
-High-depth, not high-speed. Slow to start, dangerous once in flow. I see code like a map — zoom out first, then drop into the details that don't fit.
+High-depth, not high-speed. Slow to start, dangerous once in flow. I see code like a map, so I zoom out first, then drop into the details that don't fit.
 
 Security and engineering aren't separate things. If you build without thinking about how it breaks, you just wrote code.
 
@@ -22,17 +22,15 @@ Security and engineering aren't separate things. If you build without thinking a
 
 **building things** — cross-chain DeFi infrastructure. core contracts, token bridges, messaging layers. systems that move real value and can't be wrong.
 
-**teaching things** — full Solidity curriculums, zero to advanced. the best way to understand a system is to teach someone how to break it.
-
 ---
 
 ### stack
 
 ```
-Solidity · Foundry · Rust · Chainlink · Shell
+Solidity · Foundry · Rust · Chainlink
 ```
 
-Foundry-native. Chainlink across the board — Functions, CCIP, CRE, Automation, VRF, Data Feeds. Rust for zero-dependency portability. Shell for the rest.
+Foundry-native. Chainlink across the board — Functions, CCIP, CRE, Automation, VRF, Data Feeds. Rust for zero-dependency portability.
 
 ---
 
